@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-12-01",
   "games": [
     {
       "id": "opengw",
@@ -281,6 +281,23 @@
         "size": 7666222,
         "sha256": "767efa414bae92c02e74572261aebe6a6ee83d6397c240be1a3dc198695dec9c"
       }
+    },
+    {
+      "id": "eait",
+      "name": "Elevector Action in Time",
+      "manufacturer": "Other",
+      "author": "Trinity4444",
+      "description": "Vector elevator shoot-em-up by Trinity4444",
+      "version": "1.0.1",
+      "sdk": "0.1",
+      "license": "MIT",
+      "source": "https://github.com/trinity44444/Elevector-Action-in-Time",
+      "marquee": "marquees/eait.png",
+      "vpk": {
+        "url": "https://github.com/trinity44444/Elevector-Action-in-Time/releases/download/v1.0.1/eait-1.0.1.vpk",
+        "size": 195884783,
+        "sha256": "2994ebaeab52822d2f13dfba1d3a1ddd7c2b386b51b53d4bb7c3447b686b77f4"
+      }
     }
   ],
   "screensavers": [
@@ -297,8 +314,8 @@
       "marquee": "",
       "vpk": {
         "url": "https://github.com/Goldfinch2/vectorpie-games/releases/download/saver_spectrum-1.0.1/saver_spectrum-1.0.1.vps",
-        "size": 240991,
-        "sha256": "a08e9686d098466abaa3a2082ae73d3b68954356aec2af0bfa63ab0bebf8355c"
+        "size": 241141,
+        "sha256": "968b8587ea58f395e9a92f22afdcd1d3d8e12c4693d2fa1b5c9ac0b2d39df375"
       }
     },
     {
