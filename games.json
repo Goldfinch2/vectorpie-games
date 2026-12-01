@@ -298,6 +298,22 @@
         "size": 195884783,
         "sha256": "2994ebaeab52822d2f13dfba1d3a1ddd7c2b386b51b53d4bb7c3447b686b77f4"
       }
+    },
+    {
+      "id": "vectorid",
+      "name": "Vectorids - Earth Defense",
+      "manufacturer": "Other",
+      "description": "Asteroids with a story - defend the Earth - by Trinity4444",
+      "version": "1.0.5",
+      "sdk": "0.1",
+      "license": "MIT",
+      "source": "https://github.com/trinity44444/vectorids",
+      "marquee": "marquees/vectorid.png",
+      "vpk": {
+        "url": "https://github.com/trinity44444/vectorids/releases/download/v1.0.5/vectorid-1.0.5.vpk",
+        "size": 2124393,
+        "sha256": "303f00824c94cba59582926739fddbb52449d6d508d23539cc4a4c86c21ba7f5"
+      }
     }
   ],
   "screensavers": [
