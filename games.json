@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "games": [
     {
       "id": "opengw",
@@ -313,6 +313,23 @@
         "url": "https://github.com/trinity44444/vectorids/releases/download/v1.0.5/vectorid-1.0.5.vpk",
         "size": 2124393,
         "sha256": "303f00824c94cba59582926739fddbb52449d6d508d23539cc4a4c86c21ba7f5"
+      }
+    },
+    {
+      "id": "neondrift",
+      "name": "Neon Drift",
+      "manufacturer": "Other",
+      "author": "Gaurav Pandey, VectorPie port",
+      "description": "A twin-stick arena shooter on a warping grid",
+      "version": "0.1.5",
+      "sdk": "0.9",
+      "license": "MIT",
+      "source": "https://github.com/Goldfinch2/vectorpie-games",
+      "marquee": "marquees/neondrift.png",
+      "vpk": {
+        "url": "https://github.com/Goldfinch2/vectorpie-games/releases/download/neon_drift-0.1.5/neondrift-0.1.5.vpk",
+        "size": 1234477,
+        "sha256": "a63c41d1c209d2b380329b1adc8ee94986e09574237a65336193cfd0544ef6f8"
       }
     }
   ],
