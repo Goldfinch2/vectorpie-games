@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "games": [
     {
       "id": "opengw",
@@ -173,15 +173,15 @@
       "name": "Tempest Enhanced",
       "manufacturer": "Atari",
       "description": "Tempest (1981) on its own board in C, enhanced. Needs the MAME tempest ROM set",
-      "version": "0.1.37",
+      "version": "0.1.38",
       "sdk": "0.1",
       "license": "none",
       "source": "https://github.com/Endprodukt/TempestEnhanced",
       "marquee": "marquees/tpenhanced.png",
       "vpk": {
-        "url": "https://github.com/Endprodukt/TempestEnhanced/releases/download/v0.1.37/tpenhanced-0.1.37.vpk",
-        "size": 2949948,
-        "sha256": "609e1918159f52304c654be7e99e25993a73f09bb883f8250da4e8bf43437558"
+        "url": "https://github.com/Endprodukt/TempestEnhanced/releases/download/v0.1.38/tpenhanced-0.1.38.vpk",
+        "size": 2958772,
+        "sha256": "8f37b3a14a5ec79367b30c775a5ed6d858abd6e8393d9175dc345f995daa7069"
       }
     },
     {
@@ -304,15 +304,15 @@
       "name": "Vectorids - Earth Defense",
       "manufacturer": "Other",
       "description": "Asteroids with a story - defend the Earth - by Trinity4444",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "sdk": "0.1",
       "license": "MIT",
       "source": "https://github.com/trinity44444/vectorids",
       "marquee": "marquees/vectorid.png",
       "vpk": {
-        "url": "https://github.com/trinity44444/vectorids/releases/download/v1.0.5/vectorid-1.0.5.vpk",
-        "size": 2124393,
-        "sha256": "303f00824c94cba59582926739fddbb52449d6d508d23539cc4a4c86c21ba7f5"
+        "url": "https://github.com/trinity44444/vectorids/releases/download/v1.0.6/vectorid-1.0.6.vpk",
+        "size": 2125390,
+        "sha256": "1810dd05728af95a7e6f05754fdf72e073947d3c1bc57f73d076fc801050ca43"
       }
     },
     {
