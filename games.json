@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "games": [
     {
       "id": "opengw",
@@ -304,15 +304,15 @@
       "name": "Vectorids - Earth Defense",
       "manufacturer": "Other",
       "description": "Asteroids with a story - defend the Earth - by Trinity4444",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "sdk": "0.1",
       "license": "MIT",
       "source": "https://github.com/trinity44444/vectorids",
       "marquee": "marquees/vectorid.png",
       "vpk": {
-        "url": "https://github.com/trinity44444/vectorids/releases/download/v1.0.6/vectorid-1.0.6.vpk",
-        "size": 2125390,
-        "sha256": "1810dd05728af95a7e6f05754fdf72e073947d3c1bc57f73d076fc801050ca43"
+        "url": "https://github.com/trinity44444/vectorids/releases/download/v1.0.7/vectorid-1.0.7.vpk",
+        "size": 2126017,
+        "sha256": "12bcdede32435977ab5ef41bcc60280155b70173dd3c0e9066cee6f89524a51d"
       }
     },
     {
