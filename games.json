@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "games": [
     {
       "id": "opengw",
@@ -230,6 +230,22 @@
         "url": "https://github.com/Endprodukt/StarWarsEnhanced/releases/download/v0.3.33/swenhanced-0.3.33.vpk",
         "size": 5439472,
         "sha256": "bc31b198631b42edd7a109320fe3bf6175326d8dfbbf5e64b882f8a26c9b4b21"
+      }
+    },
+    {
+      "id": "rtj",
+      "name": "Return Of The Jedi",
+      "manufacturer": "Atari",
+      "description": "Return of the Jedi in classic Atari QuadraScan color-vector arcade style",
+      "version": "0.3.16",
+      "sdk": "0.9",
+      "license": "none",
+      "source": "https://github.com/Endprodukt/StarWarsReturnOfTheJedi",
+      "marquee": "marquees/rtj.png",
+      "vpk": {
+        "url": "https://github.com/Endprodukt/StarWarsReturnOfTheJedi/releases/download/v0.3.16/rtj-0.3.16.vpk",
+        "size": 15721663,
+        "sha256": "253d5d9b8eb51208c42ea61a4dcf23890ec18b8b1f22820b5aa82521bd3c5ef0"
       }
     },
     {
